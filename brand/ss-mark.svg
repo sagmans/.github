@@ -1,0 +1,4 @@
+<!-- sagmans SS mark, black on clear: for light backgrounds. Source of truth for every other logo file; see brand/README.md. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 18 80 64" role="img" aria-label="sagmans">
+  <path d="M46 26H30A12 12 0 0 0 30 50A12 12 0 0 1 30 74H14M86 26H70A12 12 0 0 0 70 50A12 12 0 0 1 70 74H54" fill="none" stroke="#000" stroke-width="8"/>
+</svg>
