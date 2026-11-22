@@ -2,7 +2,8 @@
 
 The sagmans logo is an SS monogram. It is monochrome: black, white, and no
 other colour. Each S is one line of constant width, with two half-circle bowls
-and flat ends. The same geometry is used at every size.
+and flat ends. Every file uses the same path. Only the favicon has a
+heavier line and a tighter crop, so that it stays legible at 16 px.
 
 | File | Use |
 | --- | --- |
@@ -15,7 +16,8 @@ and flat ends. The same geometry is used at every size.
 ## Rules
 
 - Do not add colour, gradients, shadows, or outlines.
-- Keep clear space around the mark. Make it at least one stroke width.
+- Keep clear space around the mark. Make it at least one stroke width. The
+  mark files hold only half a stroke of space, so add the rest around them.
 - Do not stretch the mark. Scale it only with its aspect ratio.
 - Make changes in this folder first. `sagmans.com` keeps a copy of the
   favicon and mark, so copy changes there after you edit them here.
