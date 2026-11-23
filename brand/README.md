@@ -10,9 +10,9 @@ path. Only the crop, the fill colour and the background change.
 | --- | --- |
 | [`mark.svg`](mark.svg) | Black mark on a clear background. Use it on light surfaces. |
 | [`mark-white.svg`](mark-white.svg) | White mark on a clear background. Use it on dark surfaces. |
-| [`avatar.svg`](avatar.svg) | Square black tile with a white mark. Use it as a profile picture. |
+| [`avatar.svg`](avatar.svg) | Square white tile with a black mark. Use it as a profile picture. |
 | [`avatar-500.png`](avatar-500.png) | 500 × 500 PNG of `avatar.svg`. Upload it as the GitHub organisation avatar. |
-| [`favicon.svg`](favicon.svg) | Rounded black tile with a tighter crop. Use it as a browser icon. |
+| [`favicon.svg`](favicon.svg) | Rounded black tile with a tighter crop. Use it as a browser icon. It stays black on purpose: the white avatar is only for profile pictures. |
 
 ## Rules
 

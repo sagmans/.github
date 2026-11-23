@@ -1,5 +1,5 @@
-<!-- sagmans square avatar: full-bleed black, because GitHub and other hosts round the corners themselves. -->
+<!-- sagmans square avatar: black mark on full-bleed white, the owner's pick for GitHub; full-bleed because GitHub and other hosts round the corners themselves. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-22 -22 144 144" role="img" aria-label="sagmans">
-  <rect x="-22" y="-22" width="144" height="144" fill="#000"/>
-  <path d="M7 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM20 28a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM33 28a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM46 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM59 50a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM72 50a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM85 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0z" fill="#fff"/>
+  <rect x="-22" y="-22" width="144" height="144" fill="#fff"/>
+  <path d="M7 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM20 28a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM33 28a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM46 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM59 50a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM72 50a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM85 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0z" fill="#000"/>
 </svg>
