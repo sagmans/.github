@@ -1,0 +1,4 @@
+<!-- sagmans mark, white on clear: for dark backgrounds. Same geometry as mark.svg. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 20 94 60" role="img" aria-label="sagmans">
+  <path d="M7 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM20 28a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM33 28a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM46 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM59 50a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM72 50a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0zM85 39a4 4 0 0 1 8 0v22a4 4 0 0 1-8 0z" fill="#fff"/>
+</svg>
