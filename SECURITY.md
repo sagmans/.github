@@ -1,10 +1,13 @@
 # Security Policy
 
-This policy applies to every repository in the [sagmans](https://github.com/sagmans) organization that does not have its own `SECURITY.md`.
+This policy applies to every repository in the
+[sagmans](https://github.com/sagmans) organization that does not have its own
+`SECURITY.md`.
 
 ## Reporting a vulnerability
 
-Please **do not** open a public issue, discussion, or pull request for a security problem.
+Please **do not** open a public issue, discussion, or pull request for a
+security problem.
 
 Report it privately with GitHub's private vulnerability reporting:
 
@@ -26,4 +29,5 @@ Include, if you can:
 
 ## Supported versions
 
-Only the latest release of each project receives security fixes, unless that project's own documentation says otherwise.
+Only the latest release of each project receives security fixes, unless that
+project's own documentation says otherwise.
